@@ -3,9 +3,48 @@
   "product": "Promo Menupage Automation",
   "pluginId": "com.amarintv.promo.menupagebuilder",
   "channel": "stable",
-  "latest": "0.5.121",
-  "generatedAt": "2026-11-25T09:27:44.662890+00:00",
+  "latest": "0.5.122",
+  "generatedAt": "2026-12-08T09:56:36.507302+00:00",
   "releases": [
+    {
+      "version": "0.5.122",
+      "channel": "stable",
+      "mandatory": false,
+      "minPremiere": "25.6.0",
+      "maxPremiere": "27.99.99",
+      "summary": "0.5.122: Cloud Update works on PCs whose Backend runs from the private Python runtime",
+      "notes": [
+        "Fixes 'multiple backend processes require inspection' on PCs repaired with a private Python runtime (venv launcher + child = one Backend).",
+        "Only a verified launcher/child pair is accepted; any other duplicate Backend still stops with REVIEW.",
+        "Tray status/stop and rollback restart use the same verified pair.",
+        "No change to Render, Doc Sync or UI behaviour from 0.5.121."
+      ],
+      "installPackage": {
+        "filename": "PromoMenupageAutomation_CloudInstall_0.5.122.zip",
+        "size": 147530499,
+        "sha256": "69D92930A1809BF52529245CA2897681BC5BD92DDB137F0B0DA4CD6230D80DA7",
+        "url": "https://github.com/boyfk8/promo-menupage-releases/releases/download/v0.5.122/PromoMenupageAutomation_CloudInstall_0.5.122.zip"
+      },
+      "updatePackage": {
+        "filename": "PromoMenupageAutomation_Update_0.5.122.zip",
+        "size": 120955185,
+        "sha256": "DE6DC4B70BEABB107CAB7DB47D83305F675EF7B1AA80C0386F6480FD62562884",
+        "url": "https://github.com/boyfk8/promo-menupage-releases/releases/download/v0.5.122/PromoMenupageAutomation_Update_0.5.122.zip"
+      },
+      "recoveryPackage": {
+        "filename": "PromoMenupageAutomation_OneClickRecovery_0.5.122.zip",
+        "size": 121069809,
+        "sha256": "0DC383E524D70113125B5306ADCED5FD977CA648A5A6C9942B27A234BC485152",
+        "url": "https://github.com/boyfk8/promo-menupage-releases/releases/download/v0.5.122/PromoMenupageAutomation_OneClickRecovery_0.5.122.zip"
+      },
+      "ccx": {
+        "filename": "com.amarintv.promo.menupagebuilder_0.5.122.ccx",
+        "size": 100576,
+        "sha256": "E55B034C12895EAB4167FE401B0365625192017DB4A0669F8D2BC1F11A28BA57",
+        "url": "https://github.com/boyfk8/promo-menupage-releases/releases/download/v0.5.122/com.amarintv.promo.menupagebuilder_0.5.122.ccx"
+      },
+      "installPage": "https://github.com/boyfk8/promo-menupage-releases/releases/tag/v0.5.122"
+    },
     {
       "version": "0.5.121",
       "channel": "stable",
