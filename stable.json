@@ -3,9 +3,48 @@
   "product": "Promo Menupage Automation",
   "pluginId": "com.amarintv.promo.menupagebuilder",
   "channel": "stable",
-  "latest": "0.5.122",
-  "generatedAt": "2026-12-08T09:56:36.507302+00:00",
+  "latest": "0.5.123",
+  "generatedAt": "2026-12-08T11:38:19.623046+00:00",
   "releases": [
+    {
+      "version": "0.5.123",
+      "channel": "stable",
+      "mandatory": false,
+      "minPremiere": "25.6.0",
+      "maxPremiere": "27.99.99",
+      "summary": "0.5.123: Premiere panel connects to the Backend on PCs where localhost resolves to IPv6 first",
+      "notes": [
+        "Fixes 'Premiere / UXP not ready' when the panel logs 'Backend not available on any registered local port'.",
+        "The panel probes 127.0.0.1 first, then localhost with a longer timeout; identity/version checks are unchanged.",
+        "If discovery still fails, the panel error now says which address and why (timeout / identity), for support.",
+        "No change to Backend, installer, Render, Doc Sync or UI behaviour from 0.5.122."
+      ],
+      "installPackage": {
+        "filename": "PromoMenupageAutomation_CloudInstall_0.5.123.zip",
+        "size": 147531455,
+        "sha256": "A68071D0343DA3430F8A0E40D1FE6FA9C34C29C07E28D2B0CD559CAEDE53E6B2",
+        "url": "https://github.com/boyfk8/promo-menupage-releases/releases/download/v0.5.123/PromoMenupageAutomation_CloudInstall_0.5.123.zip"
+      },
+      "updatePackage": {
+        "filename": "PromoMenupageAutomation_Update_0.5.123.zip",
+        "size": 120956141,
+        "sha256": "2F4CA4C7DA842D072BB48DD7C3D489633B948DD5FB3C09489EAF53C2947EEAD8",
+        "url": "https://github.com/boyfk8/promo-menupage-releases/releases/download/v0.5.123/PromoMenupageAutomation_Update_0.5.123.zip"
+      },
+      "recoveryPackage": {
+        "filename": "PromoMenupageAutomation_OneClickRecovery_0.5.123.zip",
+        "size": 121070764,
+        "sha256": "478769053E5C02E2455A72D169DFEA690864249EBDCC64099234F694F9ED3D4C",
+        "url": "https://github.com/boyfk8/promo-menupage-releases/releases/download/v0.5.123/PromoMenupageAutomation_OneClickRecovery_0.5.123.zip"
+      },
+      "ccx": {
+        "filename": "com.amarintv.promo.menupagebuilder_0.5.123.ccx",
+        "size": 101054,
+        "sha256": "337408D10AC28A39CD0064500274FE2D25BA04BDFFCE5288B95BD16F41E3E117",
+        "url": "https://github.com/boyfk8/promo-menupage-releases/releases/download/v0.5.123/com.amarintv.promo.menupagebuilder_0.5.123.ccx"
+      },
+      "installPage": "https://github.com/boyfk8/promo-menupage-releases/releases/tag/v0.5.123"
+    },
     {
       "version": "0.5.122",
       "channel": "stable",
